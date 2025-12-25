@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Waste Collection System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h1>Smart Waste System</h1>
+            <div class="controls">
+                <button id="simulate-btn" class="btn">Simulate Bins</button>
+                <button id="optimize-btn" class="btn btn-primary">Optimize Route</button>
+            </div>
+            
+            <div class="stats">
+                <h2>Dashboard</h2>
+                <div class="stat-item">
+                    <span>Total Bins:</span>
+                    <span id="total-bins">0</span>
+                </div>
+                <div class="stat-item">
+                    <span>Overflow Risk:</span>
+                    <span id="risk-bins" class="text-red">0</span>
+                </div>
+                <div class="stat-item">
+                    <span>Collected Today:</span>
+                    <span id="collected-bins">0</span>
+                </div>
+            </div>
+
+            <div class="legend">
+                <h3>Legend</h3>
+                <div class="legend-item"><span class="dot green"></span> < 50%</div>
+                <div class="legend-item"><span class="dot yellow"></span> 50-80%</div>
+                <div class="legend-item"><span class="dot red"></span> > 80%</div>
+            </div>
+
+            <div id="route-info" class="hidden">
+                <h3>Route Details</h3>
+                <p>Distance: <span id="route-distance">-</span></p>
+                <p>Duration: <span id="route-duration">-</span></p>
+            </div>
+        </div>
+        <div id="map"></div>
+    </div>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
